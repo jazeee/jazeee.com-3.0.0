@@ -57,7 +57,7 @@ export function PresentationDetails(props: Props) {
           {location} on {date}
         </Typography>
       </CardContent>
-      <Box flexGrow={1} />
+      <Box sx={{ flexGrow: 1 }} />
       <CardActions
         sx={{
           gap: 1,

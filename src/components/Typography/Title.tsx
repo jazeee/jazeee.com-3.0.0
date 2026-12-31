@@ -11,7 +11,7 @@ export interface TitleProps
 
 export const Title = forwardRef(
   (props: TitleProps, ref: ForwardedRef<HTMLHeadingElement>) => {
-    const { variant = "h1", bold, sx, color, component, ...rest } = props;
+    const { variant = "h1", bold, sx, component, ...rest } = props;
     return (
       <Typography
         {...rest}

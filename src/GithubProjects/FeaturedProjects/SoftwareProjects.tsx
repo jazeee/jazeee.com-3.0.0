@@ -12,7 +12,7 @@ import { GithubProject } from '../components/GithubProject';
 export function SoftwareProjects() {
   return (
     <Container>
-      <Typography variant="h1" paragraph>
+      <Typography variant="h1" gutterBottom>
         Software Projects
       </Typography>
       {SOFTWARE_PROJECTS.map((project) => {

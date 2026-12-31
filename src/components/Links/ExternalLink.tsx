@@ -10,7 +10,7 @@ interface ExternalLinkProps extends Omit<LinkProps, 'href'> {
 
 export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
   function ForwardRefExternalLink(props, ref) {
-    const { children, openInNewTabIsVisible, to, ...otherProps } = props;
+    const { children, openInNewTabIsVisible = true, to, ...otherProps } = props;
     return (
       <Link ref={ref} {...otherProps} href={to} target="_blank" rel="noopener">
         {children}
@@ -22,6 +22,3 @@ export const ExternalLink = forwardRef<HTMLAnchorElement, ExternalLinkProps>(
   }
 );
 
-ExternalLink.defaultProps = {
-  openInNewTabIsVisible: true,
-};

@@ -5,7 +5,7 @@ import { PostDefinitionBlock } from './Definition';
 export function FlakyTestDefinitions() {
   return (
     <>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Definitions
       </Typography>
       <PostDefinitionBlock

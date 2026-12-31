@@ -6,8 +6,8 @@ import { Spacer } from 'src/components/Spacers/Spacer';
 
 export function PageLoadingIndicator() {
   return (
-    <Box display="flex" flexDirection="column" width="100%" alignItems="center">
-      <Box height="35vh" />
+    <Box sx={{ display: 'flex', flexDirection: 'column', width: '100%', alignItems: 'center' }}>
+      <Box sx={{ height: '35vh' }} />
       <CircularProgress color="secondary" size={64} />
       <Spacer height={2} />
       <Typography variant="h2" component="p">

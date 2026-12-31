@@ -8,15 +8,17 @@ import { skills } from '../SkillsData/utils';
 export function SkillsPlots() {
   return (
     <Container maxWidth="lg">
-      <Typography variant="h1" paragraph>
+      <Typography variant="h1" gutterBottom>
         Skill Plots
       </Typography>
       <Box
-        display="flex"
-        flexDirection="column"
-        gap={{
-          xs: 2,
-          md: 4,
+        sx={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: {
+            xs: 2,
+            md: 4,
+          },
         }}
       >
         {skills.skillTypes.map((skillType) => (

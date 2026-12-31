@@ -8,10 +8,10 @@ import { Publication } from './Publication';
 export function Publications() {
   return (
     <Container>
-      <Typography variant="h1" paragraph>
+      <Typography variant="h1" gutterBottom>
         Publications
       </Typography>
-      <Box display="grid" gap={1}>
+      <Box sx={{ display: 'grid', gap: 1 }}>
         {PUBLICATIONS.map((publication) => {
           return <Publication key={publication.name} publication={publication} />;
         })}
