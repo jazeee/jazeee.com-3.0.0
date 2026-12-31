@@ -1,13 +1,13 @@
-import Typography from '@mui/material/Typography';
+import { Title } from 'src/components/Typography/Title';
 
 import { PostDefinitionBlock } from './Definition';
 
 export function FlakyTestDefinitions() {
   return (
     <>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Definitions
-      </Typography>
+      </Title>
       <PostDefinitionBlock
         name="Pull Requests (PRs)/Change Requests/Diffs"
         description="The software engineering process to indicate that code changes are ready to be incorporated (merged) into the main software repository."

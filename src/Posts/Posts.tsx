@@ -1,6 +1,7 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
-import Typography from '@mui/material/Typography';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 import { InternalLink } from 'src/components/Links';
 import { Layout } from 'src/Layouts/Layout';
@@ -15,42 +16,42 @@ export function PostsPage() {
       description="Part one of a post discussing zero flaky tests in a software engineering team."
     >
       <Container maxWidth="md">
-        <Typography variant="h1" gutterBottom>
+        <Title variant="h1" component="h1">
           Articles
-        </Typography>
+        </Title>
         <Box sx={{ display: 'grid', gap: 1 }}>
-          <Typography gutterBottom>
+          <Text>
             Flaky Tests Series -{' '}
             <InternalLink to="./zero-flaky-tests/engineering-impact">
               Flaky Tests and Engineering Impact
             </InternalLink>
-          </Typography>
-          <Typography gutterBottom>
+          </Text>
+          <Text>
             Flaky Tests Series -{' '}
             <InternalLink to="./zero-flaky-tests/strategies">
               Reliable Testing Guidelines
             </InternalLink>
-          </Typography>
-          <Typography gutterBottom>
+          </Text>
+          <Text>
             React Series -{' '}
             <InternalLink to="./react/state-management">State Management</InternalLink>
-          </Typography>
-          <Typography gutterBottom>
+          </Text>
+          <Text>
             React Series -{' '}
             <InternalLink to="./react/boundary-spacing">{BOUNDARY_SPACING_POST_TITLE}</InternalLink>
-          </Typography>
-          <Typography gutterBottom>
+          </Text>
+          <Text>
             Engineering Series -{' '}
             <InternalLink to="./engineering/third-party-dependencies">
               {THIRD_PARTY_DEPENDENCIES_POST_TITLE}
             </InternalLink>
-          </Typography>
-          <Typography gutterBottom>
+          </Text>
+          <Text>
             Engineering Experiences -{' '}
             <InternalLink to="./engineering-2019-2023">
               My Engineering Contributions from 2019-2023
             </InternalLink>
-          </Typography>
+          </Text>
         </Box>
       </Container>
     </Layout>
