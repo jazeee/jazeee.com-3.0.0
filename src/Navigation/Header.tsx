@@ -36,9 +36,11 @@ export function Header(props: Props) {
         anchor="left"
         open={sideBarIsOpen}
         onClose={() => setSideBarIsOpen(false)}
-        PaperProps={{
-          sx: {
-            justifyContent: 'space-between',
+        slotProps={{
+          paper: {
+            sx: {
+              justifyContent: 'space-between',
+            },
           },
         }}
       >
