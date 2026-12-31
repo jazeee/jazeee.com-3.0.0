@@ -8,9 +8,11 @@
       "DOM.Iterable"
     ],
     "module": "ESNext",
-    "baseUrl": "./",
     "skipLibCheck": true,
     /* Bundler mode */
+    "paths": {
+      "src/*": ["./src/*"]
+    },
     "moduleResolution": "bundler",
     "allowImportingTsExtensions": true,
     "resolveJsonModule": true,

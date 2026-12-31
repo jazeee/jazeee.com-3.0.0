@@ -29,43 +29,43 @@ export function ReactStateManagementPost() {
         date: '2023-03-18',
       }}
     >
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Summary
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         State management is a core concept for React due to its declarative nature. The online{' '}
         <ExternalLink to="https://react.dev/learn">React training guidelines</ExternalLink> provide
         an excellent set of information regarding core concepts. In this post, I&apos;ll summarize
         state management code patterns, and go over persistence in the UI.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         React Hooks
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         React hooks are composable and reusable functions that you can use to abstract React code.
         Hooks can help separate functionality from rendering. You can create your own hook to wrap
         and provide other hooks and functionality.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         React hooks introduce a number of useful coding patterns that solve pain points in a
         declarative manner. Think of hooks as components with no rendering response.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         In-Memory State Management
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         React provides a hook, <Code>useState</Code>, to manage reactive in-memory state. You can
         compose more complex functionality around this state management.
       </Typography>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Example
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         A simple hook that maintains state, and provides an extra derived value.
       </Typography>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.useMyValue} />
       <Spacer height={1} />
-      <Typography paragraph>
+      <Typography gutterBottom>
         A hook that demonstrates updating state. It is important to use this form when updating
         state based on current state. Note also, I use <Code>useCallback</Code> to memoize the
         functions. See also,{' '}
@@ -76,10 +76,10 @@ export function ReactStateManagementPost() {
       </Typography>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.useIncrementer} />
       <Spacer height={1} />
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Risks of Directly Mutating State
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         In the above example, I go over updating state based on prior state. Similarly, you should
         ensure that you don&apos;t directly mutate state, and instead, create a new object or array.
         See{' '}
@@ -92,30 +92,30 @@ export function ReactStateManagementPost() {
         </ExternalLink>
         .
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Accessing State and Functionality Through the Stack
       </Typography>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         React Context
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         <ExternalLink to="https://react.dev/learn/passing-data-deeply-with-context">
           React Context
         </ExternalLink>{' '}
         is React&apos;s solution to sharing state within an area of code.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Many projects are based on React Context, including{' '}
         <ExternalLink to="https://reactrouter.com/en/main">React Router</ExternalLink>,{' '}
         <ExternalLink to="https://formik.org/">Formik</ExternalLink>, and others.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         I have had a lot of success using React Context, and particularly recommend using{' '}
         <ExternalLink to="https://www.npmjs.com/package/constate">React Constate</ExternalLink>
       </Typography>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.constateExample} />
       <Spacer height={1} />
-      <Typography variant="h3" paragraph sx={{ textDecoration: 'lineThrough' }}>
+      <Typography variant="h3" gutterBottom sx={{ textDecoration: 'lineThrough' }}>
         Redux
       </Typography>
       <Typography>
@@ -145,14 +145,14 @@ export function ReactStateManagementPost() {
           to maintain form field state, since each typed character can result in a lot of lag.
         </Li>
       </Ol>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Managing State Outside of RAM
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         You can persist state outside of memory. The browser provides a number of alternatives for
         maintaining state. You can also, of course, store data to an API service.
       </Typography>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Cookies
       </Typography>
       <Typography>
@@ -169,7 +169,7 @@ export function ReactStateManagementPost() {
           </WarningLine>
         </ListItem>
       </List>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Web Storage API
       </Typography>
       <Typography>
@@ -199,25 +199,25 @@ export function ReactStateManagementPost() {
           </Span>
         </ListItem>
       </List>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         URL as State
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         The URL is a great place to maintain some state. For example, the URL can contain properties
         (aka slugs): <Code>/path/values/:id</Code> where <Code>:id</Code> is a slug. Similarly, the
         URL can contain query parameters: <Code>/path?queryParam=5</Code>.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         <ExternalLink to="https://reactrouter.com/en/main">React Router</ExternalLink>, provides
         reactive access to route slugs and query parameters via hooks: <Code>useLocation</Code> and{' '}
         <Code>useParams</Code>.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Slugs and query parameters can, (and should), be used for state management. For example,
         when a user selects a tab in the UI, you can maintain this state as a query parameter. The
         user can refresh the UI to see the same tab.
       </Typography>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Browser Location State
       </Typography>
       <Typography>
@@ -249,14 +249,14 @@ export function ReactStateManagementPost() {
         <ListItem>Emailed links do not include this state (obviously).</ListItem>
         <ListItem>Testing is also more complex.</ListItem>
       </List>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Summary
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Generally, React is a state driven system, and we should leverage the appropriate tools for
         the job. There are many choices, each with their benefits and constraints. Choose wisely.
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         In my next post, I will cover the dangers of <Code>useEffect</Code>, along with
         recommendations and strategies.
       </Typography>

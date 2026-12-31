@@ -32,9 +32,11 @@ export function PostLayout(props: Props) {
           <Typography color="text.primary">{breadcrumbName}</Typography>
         </Breadcrumbs>
         <Box
-          margin={{
-            xs: 0,
-            sm: 4,
+          sx={{
+            margin: {
+              xs: 0,
+              sm: 4,
+            },
           }}
         >
           <Typography variant="h1">{headlineProps.title}</Typography>

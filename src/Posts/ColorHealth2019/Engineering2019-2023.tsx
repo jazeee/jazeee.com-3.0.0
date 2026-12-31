@@ -26,24 +26,24 @@ export function Engineering2019To2023Post() {
         date: '2023-03-14',
       }}
     >
-      <Typography paragraph>
+      <Typography gutterBottom>
         I started working at <ExternalLink to="https://color.com">Color Health</ExternalLink> as a
         software engineer and front-end technical lead in 2019. When I started, there were about 30
         people in the engineering department.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Background
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Color hired me to help build up the React front-end implementation, and to guide the team
         with React and TypeScript concepts, including function components, hooks, context, etc. This
         was about six months before the COVID-19 pandemic, and was a bit fortuitous, since those six
         months gave me and the team enough time to strengthen the React code patterns and concepts.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         COVID-19 and Engineering
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Color Health had the laboratory infrastructure and expertise to provide COVID-19 testing,
         but needed software to support it. They also needed this to be implemented within a very
         short time, on the order of 10 days!{' '}
@@ -68,10 +68,10 @@ export function Engineering2019To2023Post() {
         we applied the same concepts towards COVID-19 vaccination scheduling and onsite platforms,
         and expanded from there.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         User Interfaces and Infrastructure Team
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         As the work continued, the engineering team grew to over a 100 people. Color expanded into
         other areas of work, such as preventive care and behavioral health.{' '}
         <ExternalLink to={storybookExampleScreenShot} openInNewTabIsVisible={false}>
@@ -91,24 +91,24 @@ export function Engineering2019To2023Post() {
         including planning and re-architecting the front-end infrastructure to support multiple
         products.
       </Typography>
-      <Typography variant="h3" paragraph>
+      <Typography variant="h3" gutterBottom>
         Team Call Out
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         I have to say, the UX infrastructure team of engineers and designers was an extremely solid
         team of highly effective people. I am proud and humbled to have had the opportunity to work
         with them. It&apos;s not a common scenario to find a well gelled and categorically strong
         team of people.
       </Typography>
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         Contribution Metrics
       </Typography>
       <ContributionMetrics2019To2023 totalCommitsAreVisible />
       <Spacer height={1} />
-      <Typography variant="h2" paragraph>
+      <Typography variant="h2" gutterBottom>
         March 2023 - Layoffs
       </Typography>
-      <Typography paragraph>
+      <Typography gutterBottom>
         Of course, all good things come to an end. In 2023, COVID-19 testing ended, and government
         funding dried up. Color scaled back the engineering team in a second round of layoffs. The
         UX-infra team was disbanded, including myself.

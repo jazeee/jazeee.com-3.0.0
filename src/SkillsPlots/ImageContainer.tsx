@@ -24,7 +24,7 @@ export function SkillsPlotsImageContainer() {
   const skillsPlotImages = screenIsWide ? desktopSkillsPlotImages : mobileSkillsPlotImages;
   return (
     <Container>
-      <Typography variant="h1" component="p" paragraph>
+      <Typography variant="h1" component="p">
         Skills
       </Typography>
       <InternalLink to="/skills-plots">

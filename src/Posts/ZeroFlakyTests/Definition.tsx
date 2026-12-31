@@ -9,7 +9,7 @@ interface IPostDefinition {
 export function PostDefinitionBlock(props: IPostDefinition) {
   const { name, description } = props;
   return (
-    <Typography paragraph>
+    <Typography gutterBottom>
       <Span
         sx={{
           color: (theme) => theme.typography.h1.color,

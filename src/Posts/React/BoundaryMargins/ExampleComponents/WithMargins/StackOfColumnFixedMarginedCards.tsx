@@ -6,7 +6,7 @@ export function StackOfColumnFixedMarginedCards() {
   return (
     <Stack spacing={0}>
       <CardWithMargins>Hello</CardWithMargins>
-      <Box marginBottom={-2}>
+      <Box sx={{ marginBottom: -2 }}>
         <CardWithMargins>World</CardWithMargins>
       </Box>
     </Stack>

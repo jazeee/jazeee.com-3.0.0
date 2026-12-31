@@ -63,7 +63,7 @@ export function AllGithubProjects() {
   }, [setProjects, setIsLoading, page, setStatus]);
   return (
     <Container>
-      <Typography variant="h1" paragraph>
+      <Typography variant="h1" gutterBottom>
         All Github Projects
       </Typography>
       {isLoading && <CircularProgress color="secondary" />}

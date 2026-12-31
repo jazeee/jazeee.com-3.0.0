@@ -13,7 +13,7 @@ export function SideBar(props: Props) {
   const { closeSideBar } = props;
 
   return (
-    <Box width={250} role="presentation" onClick={closeSideBar} onKeyDown={closeSideBar}>
+    <Box sx={{ width: 250 }} role="presentation" onClick={closeSideBar} onKeyDown={closeSideBar}>
       <List component="nav">
         {SIDE_BAR_PATHS.map((item) => {
           return <SideBarListItem key={item.path} sideBarItem={item} />;

@@ -1,3 +1,4 @@
+import * as React from 'react';
 import { lazy, LazyExoticComponent } from 'react';
 
 /**
@@ -9,10 +10,10 @@ import { lazy, LazyExoticComponent } from 'react';
 export function lazyNamedImport(
   path: string,
   namedExport: string
-): Record<string, LazyExoticComponent<() => JSX.Element>> {
+): Record<string, LazyExoticComponent<() => React.JSX.Element>> {
   return {
     [namedExport]: lazy(async () => ({
-      default: (await import(path))[namedExport] as () => JSX.Element,
+      default: (await import(path))[namedExport] as () => React.JSX.Element,
     })),
   };
 }

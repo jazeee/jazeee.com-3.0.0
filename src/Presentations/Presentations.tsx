@@ -8,7 +8,7 @@ import { PresentationDetails } from './Presentation';
 export function Presentations() {
   return (
     <Container>
-      <Typography variant="h1" paragraph>
+      <Typography variant="h1" gutterBottom>
         Presentations
       </Typography>
       <Grid container spacing={4}>

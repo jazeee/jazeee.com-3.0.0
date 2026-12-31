@@ -42,11 +42,11 @@ export function Skills() {
             width: '50%',
           }}
         >
-          <Typography variant="h2" component="h1" paragraph>
+          <Typography variant="h2" component="h1">
             <b>React/Full Stack Software Engineer</b>
           </Typography>
           <Typography>Primary Developer Skills (Sorted by skill level):</Typography>
-          <Box marginLeft={2}>
+          <Box sx={{ marginLeft: 2 }}>
             {webAppSkillNames.map((skillName) => (
               <Typography key={skillName}>{skillName}</Typography>
             ))}
