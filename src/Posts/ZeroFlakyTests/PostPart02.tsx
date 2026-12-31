@@ -1,9 +1,10 @@
 import List from '@mui/material/List';
 import ListItem from '@mui/material/ListItem';
-import Typography from '@mui/material/Typography';
 
 import { ExternalLink, InternalLink } from 'src/components/Links';
 import { Spacer } from 'src/components/Spacers/Spacer';
+import { Text } from 'src/components/Typography/Text';
+import { Title } from 'src/components/Typography/Title';
 import { Code } from 'src/Posts/components/Code';
 import { PostLayout } from 'src/Posts/components/PostLayout';
 
@@ -24,66 +25,66 @@ export function FlakyTestsPost02() {
         date: '2023-03-19',
       }}
     >
-      <Typography gutterBottom>
+      <Text>
         In my <InternalLink to="../engineering-impact">previous post</InternalLink>, I go over the
         engineering costs of flaky tests.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         In this post, I will talk about strategies to achieve fully reliable tests, including across
         integration testing systems, such as Cypress, or Selenium.
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         Summary
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         In order to tackle flaky tests, we need to understand what can cause them. By understanding
         their causes, we can focus on increasing test reliability, and even eliminate test flake.
         This increases our confidence in tests and helps engineers focus on actual test failures. It
         also significantly impacts engineering cost.
-      </Typography>
+      </Text>
       <FlakyTestDefinitions />
       <Spacer height={1} />
-      <Typography variant="h2" gutterBottom>
+      <Title variant="h2" component="h2">
         Non-Deterministic Tests
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         Tests that have random or variable inputs or dependencies are non-deterministic, and
         therefore, can be unpredictable, flaky, and hard to debug.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Unfortunately, we tend to write tests in non-deterministic ways, on the assumption that
         &quot;our code will work for any value.&quot; For example, we tend to test with random
         values or date/time based values. We also tend to assume that web services will always work.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Indeed, using random values or date/time dependent values in tests can uncover unexpected
         edge cases. Unfortunately, by doing this, we are pushing the onus of discovering edge cases
         onto our colleagues.
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         Deterministic Test Guidelines
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         In order to improve determinism in tests, I recommend the following:
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Monitor and Publicize Test Failures.
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         When a test fails during CI or on the main branch of your code, it is a serious problem.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Make this a high priority issue and notify all engineers via a visible communication channel
         such as a Slack channel. Consider creating a triage process and notify the code owner as
         quickly as possible. Consider disabling the test until resolved.
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Use a Date/Time Mock Test Utility.
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         All software testing environments have support software for mocking functions and values.
         Examples:
-      </Typography>
+      </Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -108,10 +109,10 @@ export function FlakyTestsPost02() {
           </ExternalLink>
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Favor Fixed Values Over Random Values.
-      </Typography>
-      <Typography>Using fixed known values makes your test predictable and repeatable.</Typography>
+      </Title>
+      <Text>Using fixed known values makes your test predictable and repeatable.</Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -134,23 +135,23 @@ export function FlakyTestsPost02() {
           happens to be large enough to overflow.
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Use a Fixed Random Seed.
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         If you do choose to use random test values, set a fixed seed.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         {' '}
         Setting a fixed seed ensures that you can re-execute your test with a repeatable
         environment. This is important when your test fails and you need to debug the issue.
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Test Your Edge Cases.
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         Identify and test specific edge cases. As needed, test your code for edge cases like:
-      </Typography>
+      </Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -165,10 +166,10 @@ export function FlakyTestsPost02() {
           depending on year.
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Manage Third Party APIs and Services.
-      </Typography>
-      <Typography>Reduce or eliminate dependencies on third party services.</Typography>
+      </Title>
+      <Text>Reduce or eliminate dependencies on third party services.</Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -183,10 +184,10 @@ export function FlakyTestsPost02() {
           Yes, even things like Auth0 will fail with 503 or 429 errors.
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Cache Package Dependencies.
-      </Typography>
-      <Typography>Reduce or eliminate dependencies on package services.</Typography>
+      </Title>
+      <Text>Reduce or eliminate dependencies on package services.</Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -200,10 +201,10 @@ export function FlakyTestsPost02() {
           In addition, they may rate limit the CI servers, causing unpredictable flake.
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Order Your Test Data.
-      </Typography>
-      <Typography>Write tests to handle unordered data. Examples:</Typography>
+      </Title>
+      <Text>Write tests to handle unordered data. Examples:</Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -219,13 +220,13 @@ export function FlakyTestsPost02() {
           iteration order.{' '}
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Plan for Unpredictable Latency (Integration Testing).
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         Tests that span parts the software stack introduce unpredictable latency. While the common
         mantra is to assume that these kinds of tests will be flaky, this can be avoided.
-      </Typography>
+      </Text>
       <List
         sx={{
           listStyleType: 'decimal',
@@ -260,51 +261,51 @@ export function FlakyTestsPost02() {
           In React, be aware of <Code>useEffect</Code>, which can cause unpredictable behavior.
         </ListItem>
       </List>
-      <Typography variant="h2" gutterBottom>
+      <Title variant="h2" component="h2">
         Case Study
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         An engineer wrote a function to generate the time from morning to night. This function
         worked as expected between midnight in UTC and 7 AM PST (or 8AM PDT). During this time
         period, the function returned values like <em>-4:00 AM</em> instead of <em>12:00 AM</em>.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         This engineer wrote tests using the current date and the tests passed during their work day,
         but failed at 5 PM PST, every day. This engineer never saw the error, since they lived on
         the US east coast, and the failure occurred at 8 PM for them. Unfortunately, these test
         failures blocked all CI tests for the engineers in the US west coast, and also affected all
         users after 5 PM.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         One could argue that it was great that the tests identified the bug. This comes at the
         expense of blocking the entire team, and is therefore quite expensive. Instead, the tests
         should be made to be deterministic, by mocking the date/time for the edge cases. In doing
         so, the 5 PM PST scenario is tested continually, not just after 5 PM.
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         Conclusion
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         By employing these guidelines, we were able to successfully clean up all flaky tests.
         Indeed, by identifying and resolving the easiest fixes, we exposed hidden bugs and more
         complex non-deterministic test failures. We were then able to identify their root causes,
         and clean those up.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         As a measure of this success, I configured the continuous integration tests (including
         Cypress tests) to run every hour, for every day. These tests ran successfully throughout the
         December holidays without fail - until 2023-01-01 at midnight.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         The one test failure that occurred was one that I wrote to verify that the footer contained
         2022. I failed to mock the date! It was a once a year failure, and a simple fix. No other
         tests failed during those two weeks. This means that no engineers were blocked from
         emergency deployments or other work during the holidays.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Zero flaky tests are certainly achievable, including cross stack integration tests. The
         investment is relatively minimal, and it pays off very quickly.
-      </Typography>
+      </Text>
     </PostLayout>
   );
 }

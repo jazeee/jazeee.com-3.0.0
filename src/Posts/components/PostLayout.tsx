@@ -2,7 +2,10 @@ import Box from '@mui/material/Box';
 import Breadcrumbs from '@mui/material/Breadcrumbs';
 import Container from '@mui/material/Container';
 import Divider from '@mui/material/Divider';
+import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 import { ReactNode } from 'react';
 
 import { InternalLink } from 'src/components/Links';
@@ -39,19 +42,23 @@ export function PostLayout(props: Props) {
             },
           }}
         >
-          <Typography variant="h1">{headlineProps.title}</Typography>
-          {headlineProps.subtitle && (
-            <Typography variant="subtitle1" component="p">
-              {headlineProps.subtitle}
-            </Typography>
-          )}
-          <Typography variant="subtitle1" component="p">
-            {headlineProps.date}
-          </Typography>
-          <Spacer height={1} />
-          <Divider />
-          <Spacer height={2} />
-          {children}
+          <Stack spacing={1}>
+            <Title variant="h1" component="h1">
+              {headlineProps.title}
+            </Title>
+            {headlineProps.subtitle && (
+              <Text variant="subtitle1">
+                {headlineProps.subtitle}
+              </Text>
+            )}
+            <Text variant="subtitle1">
+              {headlineProps.date}
+            </Text>
+            <Spacer height={1} />
+            <Divider />
+            <Spacer height={2} />
+            {children}
+          </Stack>
         </Box>
       </Container>
     </Layout>

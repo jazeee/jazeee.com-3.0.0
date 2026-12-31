@@ -1,11 +1,12 @@
 import List from '@mui/material/List';
 import ListItem from '@mui/material/ListItem';
-import Typography from '@mui/material/Typography';
 
 import { ExternalLink } from 'src/components/Links';
 import { Li } from 'src/components/Lists/Li';
 import { Ol } from 'src/components/Lists/Ol';
 import { Spacer } from 'src/components/Spacers/Spacer';
+import { Text } from 'src/components/Typography/Text';
+import { Title } from 'src/components/Typography/Title';
 import { Span } from 'src/components/Span';
 import { Code } from 'src/Posts/components/Code';
 import { PostLayout } from 'src/Posts/components/PostLayout';
@@ -29,43 +30,43 @@ export function ReactStateManagementPost() {
         date: '2023-03-18',
       }}
     >
-      <Typography variant="h2" gutterBottom>
+      <Title variant="h2" component="h2">
         Summary
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         State management is a core concept for React due to its declarative nature. The online{' '}
         <ExternalLink to="https://react.dev/learn">React training guidelines</ExternalLink> provide
         an excellent set of information regarding core concepts. In this post, I&apos;ll summarize
         state management code patterns, and go over persistence in the UI.
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         React Hooks
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         React hooks are composable and reusable functions that you can use to abstract React code.
         Hooks can help separate functionality from rendering. You can create your own hook to wrap
         and provide other hooks and functionality.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         React hooks introduce a number of useful coding patterns that solve pain points in a
         declarative manner. Think of hooks as components with no rendering response.
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         In-Memory State Management
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         React provides a hook, <Code>useState</Code>, to manage reactive in-memory state. You can
         compose more complex functionality around this state management.
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Example
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         A simple hook that maintains state, and provides an extra derived value.
-      </Typography>
+      </Text>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.useMyValue} />
       <Spacer height={1} />
-      <Typography gutterBottom>
+      <Text>
         A hook that demonstrates updating state. It is important to use this form when updating
         state based on current state. Note also, I use <Code>useCallback</Code> to memoize the
         functions. See also,{' '}
@@ -73,13 +74,13 @@ export function ReactStateManagementPost() {
           queueing state updates
         </ExternalLink>
         .
-      </Typography>
+      </Text>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.useIncrementer} />
       <Spacer height={1} />
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Risks of Directly Mutating State
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         In the above example, I go over updating state based on prior state. Similarly, you should
         ensure that you don&apos;t directly mutate state, and instead, create a new object or array.
         See{' '}
@@ -91,38 +92,38 @@ export function ReactStateManagementPost() {
           updating arrays in state
         </ExternalLink>
         .
-      </Typography>
-      <Typography variant="h2" gutterBottom>
+      </Text>
+      <Title variant="h2" component="h2">
         Accessing State and Functionality Through the Stack
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Title>
+      <Title variant="h3" component="h3">
         React Context
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         <ExternalLink to="https://react.dev/learn/passing-data-deeply-with-context">
           React Context
         </ExternalLink>{' '}
         is React&apos;s solution to sharing state within an area of code.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Many projects are based on React Context, including{' '}
         <ExternalLink to="https://reactrouter.com/en/main">React Router</ExternalLink>,{' '}
         <ExternalLink to="https://formik.org/">Formik</ExternalLink>, and others.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         I have had a lot of success using React Context, and particularly recommend using{' '}
         <ExternalLink to="https://www.npmjs.com/package/constate">React Constate</ExternalLink>
-      </Typography>
+      </Text>
       <CodeBlock codeSample={REACT_STATE_CODE_SAMPLES.constateExample} />
       <Spacer height={1} />
-      <Typography variant="h3" gutterBottom sx={{ textDecoration: 'lineThrough' }}>
+      <Title variant="h3" component="h3" sx={{ textDecoration: 'lineThrough' }}>
         Redux
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         <ExternalLink to="https://redux.js.org/">Redux</ExternalLink> is a popular global state
         management system. At one time, it was the defacto-standard, but these days, I don&apos;t
         recommend it.
-      </Typography>
+      </Text>
       <Ol>
         <Li>It is typically implemented as a global mutable singleton.</Li>
         <Li>
@@ -145,20 +146,20 @@ export function ReactStateManagementPost() {
           to maintain form field state, since each typed character can result in a lot of lag.
         </Li>
       </Ol>
-      <Typography variant="h2" gutterBottom>
+      <Title variant="h2" component="h2">
         Managing State Outside of RAM
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         You can persist state outside of memory. The browser provides a number of alternatives for
         maintaining state. You can also, of course, store data to an API service.
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Cookies
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         Cookies are a traditional place to persist semi-permanent state, including an authentication
         token. Make sure to follow appropriate security settings and access control.
-      </Typography>
+      </Text>
       <List>
         <ListItem>
           <WarningLine>
@@ -169,16 +170,16 @@ export function ReactStateManagementPost() {
           </WarningLine>
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         Web Storage API
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         <ExternalLink to="https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API">
           Web storage API
         </ExternalLink>{' '}
         - <Code>window.localStorage</Code> and <Code>window.sessionStorage</Code> are useful places
         to maintain persistent state.
-      </Typography>
+      </Text>
       <List>
         <ListItem>
           <WarningLine>
@@ -199,32 +200,32 @@ export function ReactStateManagementPost() {
           </Span>
         </ListItem>
       </List>
-      <Typography variant="h3" gutterBottom>
+      <Title variant="h3" component="h3">
         URL as State
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         The URL is a great place to maintain some state. For example, the URL can contain properties
         (aka slugs): <Code>/path/values/:id</Code> where <Code>:id</Code> is a slug. Similarly, the
         URL can contain query parameters: <Code>/path?queryParam=5</Code>.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         <ExternalLink to="https://reactrouter.com/en/main">React Router</ExternalLink>, provides
         reactive access to route slugs and query parameters via hooks: <Code>useLocation</Code> and{' '}
         <Code>useParams</Code>.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         Slugs and query parameters can, (and should), be used for state management. For example,
         when a user selects a tab in the UI, you can maintain this state as a query parameter. The
         user can refresh the UI to see the same tab.
-      </Typography>
-      <Typography variant="h3" gutterBottom>
+      </Text>
+      <Title variant="h3" component="h3">
         Browser Location State
-      </Typography>
-      <Typography>
+      </Title>
+      <Text>
         <Code>location.state</Code> can transfer information as part of navigating to a new route.
         Note, however, this can introduce bugs, since the state may not exist, or the user may open
         a URL in a new browser.
-      </Typography>
+      </Text>
       <List>
         <ListItem>
           <WarningLine>
@@ -249,17 +250,17 @@ export function ReactStateManagementPost() {
         <ListItem>Emailed links do not include this state (obviously).</ListItem>
         <ListItem>Testing is also more complex.</ListItem>
       </List>
-      <Typography variant="h2" gutterBottom>
+      <Title variant="h2" component="h2">
         Summary
-      </Typography>
-      <Typography gutterBottom>
+      </Title>
+      <Text>
         Generally, React is a state driven system, and we should leverage the appropriate tools for
         the job. There are many choices, each with their benefits and constraints. Choose wisely.
-      </Typography>
-      <Typography gutterBottom>
+      </Text>
+      <Text>
         In my next post, I will cover the dangers of <Code>useEffect</Code>, along with
         recommendations and strategies.
-      </Typography>
+      </Text>
     </PostLayout>
   );
 }

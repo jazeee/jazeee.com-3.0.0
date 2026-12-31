@@ -1,6 +1,5 @@
-import Typography from '@mui/material/Typography';
-
 import { Span } from 'src/components/Span';
+import { Text } from 'src/components/Typography/Text';
 
 interface IPostDefinition {
   name: string;
@@ -9,7 +8,7 @@ interface IPostDefinition {
 export function PostDefinitionBlock(props: IPostDefinition) {
   const { name, description } = props;
   return (
-    <Typography gutterBottom>
+    <Text>
       <Span
         sx={{
           color: (theme) => theme.typography.h1.color,
@@ -18,6 +17,6 @@ export function PostDefinitionBlock(props: IPostDefinition) {
         <b>{name}</b>
       </Span>
       : {description}
-    </Typography>
+    </Text>
   );
 }
