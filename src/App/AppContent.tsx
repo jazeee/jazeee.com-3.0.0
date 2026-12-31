@@ -1,9 +1,9 @@
 import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
 
 import { Header } from 'src/Navigation';
 
 import { AppRoutes } from './Routes';
+import { Text } from 'src/components/Typography/Text';
 
 export function AppContent() {
   return (
@@ -13,7 +13,7 @@ export function AppContent() {
         <AppRoutes />
       </Box>
       <Box component="footer" sx={{ paddingTop: 2, paddingBottom: 1 }}>
-        <Typography sx={{ textAlign: 'center' }}>© {new Date().getFullYear()} Jaz Singh</Typography>
+        <Text sx={{ textAlign: 'center' }}>© {new Date().getFullYear()} Jaz Singh</Text>
       </Box>
     </Box>
   );

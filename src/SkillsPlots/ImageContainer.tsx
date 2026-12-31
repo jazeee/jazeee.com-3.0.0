@@ -1,11 +1,11 @@
 import Container from '@mui/material/Container';
 import { useTheme } from '@mui/material/styles';
-import Typography from '@mui/material/Typography';
 import useMediaQuery from '@mui/material/useMediaQuery';
 
 import { Image } from 'src/components/Image';
 import { InternalLink } from 'src/components/Links';
 import { usePaletteModeContext } from 'src/components/Theme/paletteModeContext';
+import { Title } from 'src/components/Typography/Title';
 
 const desktopSkillsPlotImages = {
   dark: '/static/images/skillPlotsDarkMode-2024.png',
@@ -24,9 +24,9 @@ export function SkillsPlotsImageContainer() {
   const skillsPlotImages = screenIsWide ? desktopSkillsPlotImages : mobileSkillsPlotImages;
   return (
     <Container>
-      <Typography variant="h1" component="p">
+      <Title variant="h1" component="h1">
         Skills
-      </Typography>
+      </Title>
       <InternalLink to="/skills-plots">
         <Image src={skillsPlotImages[paletteMode]} alt="Skill Plots" width="100%" />
         Go to Skills

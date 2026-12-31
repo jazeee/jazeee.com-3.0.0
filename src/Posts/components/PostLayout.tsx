@@ -3,7 +3,6 @@ import Breadcrumbs from '@mui/material/Breadcrumbs';
 import Container from '@mui/material/Container';
 import Divider from '@mui/material/Divider';
 import Stack from '@mui/material/Stack';
-import Typography from '@mui/material/Typography';
 import { Title } from 'src/components/Typography/Title';
 import { Text } from 'src/components/Typography/Text';
 import { ReactNode } from 'react';
@@ -31,7 +30,7 @@ export function PostLayout(props: Props) {
           <InternalLink underline="hover" to="/posts">
             Articles
           </InternalLink>
-          <Typography color="text.primary">{breadcrumbName}</Typography>
+          <Text color="text.primary">{breadcrumbName}</Text>
         </Breadcrumbs>
         <Box
           sx={{

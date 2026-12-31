@@ -1,14 +1,15 @@
-import Typography from '@mui/material/Typography';
 
 import { Layout } from '../Layouts/Layout';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 function NotFoundPage() {
   return (
     <Layout title="404: Not found" description="An invalid route">
-      <Typography variant="h1" gutterBottom>
+      <Title variant="h1" gutterBottom component="h1">
         NOT FOUND
-      </Typography>
-      <Typography>You just hit a route that doesn&#39;t exist... the sadness.</Typography>
+      </Title>
+      <Text>You just hit a route that doesn&#39;t exist... the sadness.</Text>
     </Layout>
   );
 }

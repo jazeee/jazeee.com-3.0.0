@@ -1,9 +1,9 @@
-import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
 
 import { GithubIcon } from '../../components/Icons/GithubIcon';
 import { ExternalLink } from '../../components/Links';
 import { ISoftwareProject } from '../types';
+import { Text } from 'src/components/Typography/Text';
 
 interface Props {
   project: ISoftwareProject;
@@ -26,16 +26,16 @@ export function GithubProject(props: Props) {
       }}
     >
       <Grid size={{ xs: 12, md: 'auto' }}>
-        <Typography sx={{ fontWeight: 'bold' }}>
+        <Text sx={{ fontWeight: 'bold' }}>
           {url ? <ExternalLink to={url}>{name}</ExternalLink> : name}
           {description && ':'}
-        </Typography>
+        </Text>
       </Grid>
       <Grid size={{ xs: 12, md: 'grow' }}>
-        <Typography>{description && `${description}`}</Typography>
+        <Text>{description && `${description}`}</Text>
       </Grid>
       <Grid size={{ xs: 12, md: 'auto' }}>
-        <Typography
+        <Text
           sx={{
             textAlign: {
               xs: 'left',
@@ -54,7 +54,7 @@ export function GithubProject(props: Props) {
             />
             Github
           </ExternalLink>
-        </Typography>
+        </Text>
       </Grid>
     </Grid>
   );

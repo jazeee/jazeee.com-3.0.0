@@ -3,12 +3,13 @@ import Card from '@mui/material/Card';
 import CardActions from '@mui/material/CardActions';
 import CardContent from '@mui/material/CardContent';
 import CardMedia from '@mui/material/CardMedia';
-import Typography from '@mui/material/Typography';
 
 import { Spacer } from 'src/components/Spacers/Spacer';
 
 import { IPresentation } from './data';
 import { ExternalLink } from '../components/Links';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 const CARD_BACKGROUND_COLOR = '#333';
 
@@ -50,12 +51,12 @@ export function PresentationDetails(props: Props) {
         }}
       />
       <CardContent>
-        <Typography gutterBottom variant="h5" color="textSecondary" component="p">
+        <Title gutterBottom variant="h5" color="textSecondary" component="h5">
           {name}
-        </Typography>
-        <Typography variant="body2" color="textSecondary" component="p">
+        </Title>
+        <Text variant="body2" color="textSecondary">
           {location} on {date}
-        </Typography>
+        </Text>
       </CardContent>
       <Box sx={{ flexGrow: 1 }} />
       <CardActions

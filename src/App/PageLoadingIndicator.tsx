@@ -1,8 +1,8 @@
 import Box from '@mui/material/Box';
 import CircularProgress from '@mui/material/CircularProgress';
-import Typography from '@mui/material/Typography';
 
 import { Spacer } from 'src/components/Spacers/Spacer';
+import { Title } from 'src/components/Typography/Title';
 
 export function PageLoadingIndicator() {
   return (
@@ -10,9 +10,9 @@ export function PageLoadingIndicator() {
       <Box sx={{ height: '35vh' }} />
       <CircularProgress color="secondary" size={64} />
       <Spacer height={2} />
-      <Typography variant="h2" component="p">
+      <Title variant="h2" component="h2">
         Loading...
-      </Typography>
+      </Title>
     </Box>
   );
 }
