@@ -9,7 +9,6 @@ import { Text } from 'src/components/Typography/Text';
 import { ReactNode } from 'react';
 
 import { InternalLink } from 'src/components/Links';
-import { Spacer } from 'src/components/Spacers/Spacer';
 import { ILayoutProps, Layout } from 'src/Layouts/Layout';
 
 interface Props {
@@ -42,21 +41,21 @@ export function PostLayout(props: Props) {
             },
           }}
         >
-          <Stack spacing={1}>
-            <Title variant="h1" component="h1">
-              {headlineProps.title}
-            </Title>
-            {headlineProps.subtitle && (
+          <Stack spacing={2}>
+            <Stack spacing={1}>
+              <Title variant="h1" component="h1">
+                {headlineProps.title}
+              </Title>
+              {headlineProps.subtitle && (
+                <Text variant="subtitle1">
+                  {headlineProps.subtitle}
+                </Text>
+              )}
               <Text variant="subtitle1">
-                {headlineProps.subtitle}
+                {headlineProps.date}
               </Text>
-            )}
-            <Text variant="subtitle1">
-              {headlineProps.date}
-            </Text>
-            <Spacer height={1} />
+            </Stack>
             <Divider />
-            <Spacer height={2} />
             {children}
           </Stack>
         </Box>
