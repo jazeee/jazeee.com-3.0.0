@@ -52,4 +52,4 @@ function usePaletteMode() {
   };
 }
 
-export const [PaletteModeContext, usePaletteModeContext] = constate(usePaletteMode);
+export const [PaletteModeProvider, usePaletteModeContext] = constate(usePaletteMode);

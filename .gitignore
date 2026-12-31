@@ -49,3 +49,4 @@ tsconfig.tsbuildinfo
 /playwright-report/
 /blob-report/
 /playwright/.cache/
+.claude-session-state
