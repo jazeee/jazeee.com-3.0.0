@@ -36,9 +36,11 @@ export function Header(props: Props) {
         anchor="left"
         open={sideBarIsOpen}
         onClose={() => setSideBarIsOpen(false)}
-        PaperProps={{
-          sx: {
-            justifyContent: 'space-between',
+        slotProps={{
+          paper: {
+            sx: {
+              justifyContent: 'space-between',
+            },
           },
         }}
       >
@@ -88,8 +90,8 @@ export function Header(props: Props) {
             <InternalLink to="/" color="inherit" underline="none">
               {siteTitle}
             </InternalLink>
-            <Box flexGrow={1} />
-            <Box display="flex" gap={1} alignItems="center">
+            <Box sx={{ flexGrow: 1 }} />
+            <Box sx={{ display: 'flex', gap: 1, alignItems: 'center' }}>
               <Tooltip title="Toggle Palette Mode" placement="bottom-start">
                 <IconButton
                   sx={{ color: paletteModeIsDark ? DARK_MODE_COLOR : LIGHT_MODE_COLOR, padding: 0 }}

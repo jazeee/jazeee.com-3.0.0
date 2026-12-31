@@ -1,5 +1,5 @@
 import Typography from '@mui/material/Typography';
-import Grid from '@mui/material/Unstable_Grid2/Grid2';
+import Grid from '@mui/material/Grid';
 
 import { GithubIcon } from '../../components/Icons/GithubIcon';
 import { ExternalLink } from '../../components/Links';
@@ -16,8 +16,8 @@ export function GithubProject(props: Props) {
     <Grid
       container
       spacing={1}
-      justifyContent="space-between"
       sx={{
+        justifyContent: 'space-between',
         '& + &': {
           borderTop: `1px solid #e6e6e6`,
           marginTop: 1,
@@ -25,16 +25,16 @@ export function GithubProject(props: Props) {
         },
       }}
     >
-      <Grid xs={12} md="auto">
+      <Grid size={{ xs: 12, md: 'auto' }}>
         <Typography sx={{ fontWeight: 'bold' }}>
           {url ? <ExternalLink to={url}>{name}</ExternalLink> : name}
           {description && ':'}
         </Typography>
       </Grid>
-      <Grid xs={12} md>
+      <Grid size={{ xs: 12, md: 'grow' }}>
         <Typography>{description && `${description}`}</Typography>
       </Grid>
-      <Grid xs={12} md="auto">
+      <Grid size={{ xs: 12, md: 'auto' }}>
         <Typography
           sx={{
             textAlign: {

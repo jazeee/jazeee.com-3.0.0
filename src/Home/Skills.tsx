@@ -1,6 +1,6 @@
 import Box from '@mui/material/Box';
 import Typography from '@mui/material/Typography';
-import Grid from '@mui/material/Unstable_Grid2/Grid2';
+import Grid from '@mui/material/Grid';
 
 import { Spacer } from 'src/components/Spacers/Spacer';
 import { SIDE_BAR_URLS } from 'src/Navigation/siteBarItems';
