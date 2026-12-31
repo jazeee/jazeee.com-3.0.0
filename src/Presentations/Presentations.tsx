@@ -15,7 +15,7 @@ export function Presentations() {
         {PRESENTATIONS.map((presentation) => {
           const { name, location } = presentation;
           return (
-            <Grid item xs={12} lg={6} key={`${name}-${location}`}>
+            <Grid size={{ xs: 12, lg: 6 }} key={`${name}-${location}`}>
               <PresentationDetails presentation={presentation} />
             </Grid>
           );
