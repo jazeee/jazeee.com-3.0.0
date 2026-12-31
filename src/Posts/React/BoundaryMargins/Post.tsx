@@ -1,5 +1,4 @@
 import { Stack } from '@mui/material';
-import Typography from '@mui/material/Typography';
 
 import { Code } from 'src/Posts/components/Code';
 import { PostLayout } from 'src/Posts/components/PostLayout';
@@ -14,6 +13,8 @@ import { UnfixableResponsiveRowCards } from './ExampleComponents/WithMargins/Unf
 import { ExampleComponentWrapper } from './ExampleComponentWrapper';
 import { CodeBlock } from '../../components/CodeBlock';
 import { WarningLine } from '../../components/WarningLine';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 export const BOUNDARY_SPACING_POST_TITLE = 'Boundary Spacing and Composable Components';
 
@@ -31,40 +32,40 @@ export function BoundarySpacingAndComposableComponents() {
       }}
     >
       <Stack spacing={2}>
-        <Typography variant="h2">Summary</Typography>
-        <Typography>
+        <Title variant="h2" component="h2">Summary</Title>
+        <Text>
           Boundary margins around components make components less composable. Other than page layout
           components, do not add boundary margins around components.
-        </Typography>
-        <Typography variant="h2">Considerations</Typography>
-        <Typography>
+        </Text>
+        <Title variant="h2" component="h2">Considerations</Title>
+        <Text>
           Some consumers may want 0 margin, others want larger margins. By adding margins around
           components, you force the consumer to have a negative margin, or to add math to account
           for this margin.
-        </Typography>
-        <Typography>
+        </Text>
+        <Text>
           You are also creating a fragile dependence across components - one that is hard to unwind.
           This does not scale.
-        </Typography>
-        <Typography variant="h2">Card With Margin Examples</Typography>
-        <Typography>
+        </Text>
+        <Title variant="h2" component="h2">Card With Margin Examples</Title>
+        <Text>
           To demonstrate how a component with boundary margins affect composability, consider these
           code samples.
-        </Typography>
-        <Typography variant="h3">Card With Bottom Margin</Typography>
+        </Text>
+        <Title variant="h3" component="h3">Card With Bottom Margin</Title>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.CardWithMargins} />
-        <Typography variant="h3">Stack of Margined Cards</Typography>
-        <Typography>Note that there is extra space after the two cards.</Typography>
+        <Title variant="h3" component="h3">Stack of Margined Cards</Title>
+        <Text>Note that there is extra space after the two cards.</Text>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.StackOfMarginedCards} />
         <ExampleComponentWrapper>
           <StackOfMarginedCards />
         </ExampleComponentWrapper>
-        <Typography variant="h3">Stack of Margined Cards With A Hack</Typography>
-        <Typography>
+        <Title variant="h3" component="h3">Stack of Margined Cards With A Hack</Title>
+        <Text>
           We could hack the margin in the caller, with a fragile coupling the two components. Note
           the extra <Code>Box marginBottom</Code> with <Code>-2</Code> to compensate for{' '}
           <Code>CardWithMargins</Code>.
-        </Typography>
+        </Text>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.StackOfColumnFixedMarginedCards} />
         <ExampleComponentWrapper>
           <StackOfColumnFixedMarginedCards />
@@ -76,8 +77,8 @@ export function BoundarySpacingAndComposableComponents() {
         <ExampleComponentWrapper>
           <UnfixableResponsiveRowCards />
         </ExampleComponentWrapper>
-        <Typography variant="h3">Example of Problems with Responsive Margined Cards</Typography>
-        <Typography>Four layout variants with problematic spacing.</Typography>
+        <Title variant="h3" component="h3">Example of Problems with Responsive Margined Cards</Title>
+        <Text>Four layout variants with problematic spacing.</Text>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.StackOfResponsiveMarginedCards} />
         <WarningLine>
           <Code>direction=&quot;column&quot;</Code> has extra spacing
@@ -102,56 +103,56 @@ export function BoundarySpacingAndComposableComponents() {
           <StackOfResponsiveMarginedCards direction="row-reverse" />
         </ExampleComponentWrapper>
 
-        <Typography variant="h2">Solution - Move Spacing to the Layout</Typography>
-        <Typography>
+        <Title variant="h2" component="h2">Solution - Move Spacing to the Layout</Title>
+        <Text>
           The solution to these problems is to remove boundary spacing from composable components.
           Move spacing to the layout.
-        </Typography>
-        <Typography variant="h3">A simple card</Typography>
-        <Typography>Note - this component has no added margin.</Typography>
+        </Text>
+        <Title variant="h3" component="h3">A simple card</Title>
+        <Text>Note - this component has no added margin.</Text>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.SimpleCard} />
-        <Typography variant="h3">A stack of spaced cards.</Typography>
+        <Title variant="h3" component="h3">A stack of spaced cards.</Title>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.SpacingExample} />
         <ExampleComponentWrapper>
           <StackOfSimpleCards />
         </ExampleComponentWrapper>
-        <Typography variant="h3">A stack of responsive spaced cards.</Typography>
-        <Typography>
+        <Title variant="h3" component="h3">A stack of responsive spaced cards.</Title>
+        <Text>
           This example shows why spacing belongs to the caller. The <Code>SimpleCard</Code>{' '}
           component is easy to compose in any layout even if the caller decides to lay things out in
           rows.
-        </Typography>
+        </Text>
         <CodeBlock codeSample={BOUNDARY_MARGINS_CODE_SAMPLES.ResponsiveSpacingExample} />
-        <Typography>Four layout variants.</Typography>
-        <Typography>
+        <Text>Four layout variants.</Text>
+        <Text>
           <Code>direction=&quot;column&quot;</Code>
-        </Typography>
+        </Text>
         <ExampleComponentWrapper>
           <StackOfResponsiveCards direction="column" />
         </ExampleComponentWrapper>
-        <Typography>
+        <Text>
           <Code>direction=&quot;row&quot;</Code>
-        </Typography>
+        </Text>
         <ExampleComponentWrapper>
           <StackOfResponsiveCards direction="row" />
         </ExampleComponentWrapper>
-        <Typography>
+        <Text>
           <Code>direction=&quot;row-reverse&quot;</Code>
-        </Typography>
+        </Text>
         <ExampleComponentWrapper>
           <StackOfResponsiveCards direction="row-reverse" />
         </ExampleComponentWrapper>
-        <Typography>
+        <Text>
           <Code>direction=&quot;column-reverse&quot;</Code>
-        </Typography>
+        </Text>
         <ExampleComponentWrapper>
           <StackOfResponsiveCards direction="column-reverse" />
         </ExampleComponentWrapper>
-        <Typography variant="h2">Conclusion</Typography>
-        <Typography>
+        <Title variant="h2" component="h2">Conclusion</Title>
+        <Text>
           I highly recommend creating composable components by eliminating boundary margins and
           spacing.
-        </Typography>
+        </Text>
       </Stack>
     </PostLayout>
   );

@@ -1,16 +1,16 @@
 import Container from '@mui/material/Container';
 import Grid from '@mui/material/Grid';
-import Typography from '@mui/material/Typography';
 
 import { PRESENTATIONS } from './data';
 import { PresentationDetails } from './Presentation';
+import { Title } from 'src/components/Typography/Title';
 
 export function Presentations() {
   return (
     <Container>
-      <Typography variant="h1" gutterBottom>
+      <Title variant="h1" gutterBottom component="h1">
         Presentations
-      </Typography>
+      </Title>
       <Grid container spacing={4}>
         {PRESENTATIONS.map((presentation) => {
           const { name, location } = presentation;

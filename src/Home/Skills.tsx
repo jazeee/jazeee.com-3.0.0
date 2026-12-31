@@ -1,5 +1,4 @@
 import Box from '@mui/material/Box';
-import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
 
 import { Spacer } from 'src/components/Spacers/Spacer';
@@ -8,6 +7,8 @@ import { SIDE_BAR_URLS } from 'src/Navigation/siteBarItems';
 import codeBackgroundImage from './images/codeBackground.png';
 import { ExternalLink } from '../components/Links';
 import { skills } from '../SkillsData/utils';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 const webAppSkillNames = skills
   .getDomainSkills('Software Engineering')
@@ -42,13 +43,13 @@ export function Skills() {
             width: '50%',
           }}
         >
-          <Typography variant="h2" component="h1">
+          <Title variant="h2" component="h2">
             <b>React/Full Stack Software Engineer</b>
-          </Typography>
-          <Typography>Primary Developer Skills (Sorted by skill level):</Typography>
+          </Title>
+          <Text>Primary Developer Skills (Sorted by skill level):</Text>
           <Box sx={{ marginLeft: 2 }}>
             {webAppSkillNames.map((skillName) => (
-              <Typography key={skillName}>{skillName}</Typography>
+              <Text key={skillName}>{skillName}</Text>
             ))}
           </Box>
           <Spacer height={1} />
@@ -57,9 +58,9 @@ export function Skills() {
               const { name, path } = item;
               return (
                 <Grid key={path}>
-                  <Typography variant="body1">
+                  <Text variant="body1">
                     <ExternalLink to={path}>{name}</ExternalLink>
-                  </Typography>
+                  </Text>
                 </Grid>
               );
             })}

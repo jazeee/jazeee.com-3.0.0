@@ -2,13 +2,13 @@ import Box from '@mui/material/Box';
 import Button from '@mui/material/Button';
 import CircularProgress from '@mui/material/CircularProgress';
 import Container from '@mui/material/Container';
-import Typography from '@mui/material/Typography';
 import { useEffect, useState } from 'react';
 
 import { BaseLink } from 'src/components/Links';
 import { ISoftwareProject } from 'src/GithubProjects/types';
 
 import { GithubProject } from '../components/GithubProject';
+import { Title } from 'src/components/Typography/Title';
 
 interface IGithubResponseDatum {
   name: string;
@@ -63,11 +63,11 @@ export function AllGithubProjects() {
   }, [setProjects, setIsLoading, page, setStatus]);
   return (
     <Container>
-      <Typography variant="h1" gutterBottom>
+      <Title variant="h1" gutterBottom component="h1">
         All Github Projects
-      </Typography>
+      </Title>
       {isLoading && <CircularProgress color="secondary" />}
-      {status && <Typography variant="h4">{status}</Typography>}
+      {status && <Title variant="h4" component="h4">{status}</Title>}
       {projects.map((project) => {
         return <GithubProject key={project.name} project={project} />;
       })}

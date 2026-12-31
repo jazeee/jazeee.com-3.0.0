@@ -1,5 +1,4 @@
 import { Stack } from '@mui/material';
-import Typography from '@mui/material/Typography';
 
 import { ExternalLink } from 'src/components/Links';
 import { Ol, Li, Ul } from 'src/components/Lists';
@@ -7,6 +6,8 @@ import { Code } from 'src/Posts/components/Code';
 import { PostLayout } from 'src/Posts/components/PostLayout';
 
 import { WarningLine } from '../../components/WarningLine';
+import { Title } from 'src/components/Typography/Title';
+import { Text } from 'src/components/Typography/Text';
 
 export const THIRD_PARTY_DEPENDENCIES_POST_TITLE = 'Third Party Dependencies';
 
@@ -24,13 +25,13 @@ export function ThirdPartyDependenciesPost() {
       }}
     >
       <Stack spacing={2}>
-        <Typography variant="h2">Summary</Typography>
-        <Typography>
+        <Title variant="h2" component="h2">Summary</Title>
+        <Text>
           We rely on third party code - code that we depend on, but do not author. There are
           benefits, risks, and considerations to keep in mind.
-        </Typography>
-        <Typography variant="h2">Considerations</Typography>
-        <Typography variant="h3">Benefits of Using Third Party Code</Typography>
+        </Text>
+        <Title variant="h2" component="h2">Considerations</Title>
+        <Title variant="h3" component="h3">Benefits of Using Third Party Code</Title>
         <Ul>
           <Li>We don&apos;t reinvent the wheel.</Li>
           <Li>We can rely on existing functionality.</Li>
@@ -41,7 +42,7 @@ export function ThirdPartyDependenciesPost() {
             with the third party dependency.
           </Li>
         </Ul>
-        <Typography variant="h3">Risks and Considerations of Using Third Party Code</Typography>
+        <Title variant="h3" component="h3">Risks and Considerations of Using Third Party Code</Title>
         <Ul>
           <Li>The code may not be well tested.</Li>
           <Li>The code may not be commonly used.</Li>
@@ -81,8 +82,8 @@ export function ThirdPartyDependenciesPost() {
             </Ul>
           </Li>
         </Ul>
-        <Typography variant="h2">Evaluation Guidelines</Typography>
-        <Typography>When adding or updating third party code, review the following.</Typography>
+        <Title variant="h2" component="h2">Evaluation Guidelines</Title>
+        <Text>When adding or updating third party code, review the following.</Text>
         <Ol>
           <Li>Review for license that is compatible with commercial usage.</Li>
           <Li>Review test coverage.</Li>
@@ -91,15 +92,15 @@ export function ThirdPartyDependenciesPost() {
           <Li>Consider scanning the code and its dependencies.</Li>
           <Li>Document this information in your PR and commit message.</Li>
         </Ol>
-        <Typography>
+        <Text>
           Look for download statistics online. For example, look at weekly downloads on{' '}
           <ExternalLink to="https://www.npmjs.com">NPM</ExternalLink>.
-        </Typography>
-        <Typography variant="h3">Evaluation Metrics</Typography>
+        </Text>
+        <Title variant="h3" component="h3">Evaluation Metrics</Title>
         <Stack spacing={1}>
-          <Typography variant="h4">
+          <Title variant="h4" component="h4">
             <b>High Usage:</b>
-          </Typography>
+          </Title>
           <Ul>
             <Li>
               Weekly Downloads <Code>&gt;= 1,000,000 per week.</Code>
@@ -110,9 +111,9 @@ export function ThirdPartyDependenciesPost() {
             </Li>
             <Li>This level should be safe for adoption.</Li>
           </Ul>
-          <Typography variant="h4">
+          <Title variant="h4" component="h4">
             <b>Medium Usage:</b>
-          </Typography>
+          </Title>
           <Ul>
             <Li>
               Weekly Downloads below the high usage threshold but{' '}
@@ -121,11 +122,11 @@ export function ThirdPartyDependenciesPost() {
             <Li>Use your best judgment about whether it needs more detailed review.</Li>
             <Li>Look at the source code and the level of quality and maintenance.</Li>
           </Ul>
-          <Typography variant="h4">
+          <Title variant="h4" component="h4">
             <WarningLine>
               <b>Low Usage:</b>
             </WarningLine>
-          </Typography>
+          </Title>
           <Ul>
             <Li>Weekly Downloads below the above thresholds.</Li>
             <Li>Use your best judgment about whether you actually should use it.</Li>

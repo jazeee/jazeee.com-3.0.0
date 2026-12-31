@@ -4,12 +4,12 @@ import Container from '@mui/material/Container';
 import Grid from '@mui/material/Grid';
 import Menu from '@mui/material/Menu';
 import MenuItem from '@mui/material/MenuItem';
-import Typography from '@mui/material/Typography';
 import { useState } from 'react';
 
 import { LazyLoadedSkillsPlot } from './LoadablePlot';
 import { BaseLink } from '../components/Links';
 import { skills } from '../SkillsData/utils';
+import { Title } from 'src/components/Typography/Title';
 
 const { skillTypes } = skills;
 export function SkillsPlotWithChooser() {
@@ -21,7 +21,7 @@ export function SkillsPlotWithChooser() {
   };
   return (
     <Container>
-      <Typography variant="h3" component="p">
+      <Title variant="h3" component="h3">
         Skills
         <Button
           aria-controls="simple-menu"
@@ -37,7 +37,7 @@ export function SkillsPlotWithChooser() {
           {skillType}
           <ArrowDropDownIcon />
         </Button>
-      </Typography>
+      </Title>
       <Menu
         id="plot-chooser"
         anchorEl={anchorEl}

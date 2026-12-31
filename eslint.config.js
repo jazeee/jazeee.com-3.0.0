@@ -23,8 +23,15 @@ export default tseslint.config(
       'react-hooks/exhaustive-deps': 'warn',
       curly: ['error', 'all'],
       'no-console': 'error',
+      'no-restricted-imports': ['error', {
+        paths: [
+          { name: '@mui/material/Typography', message: 'Use Title/Text components instead of Typography.' },
+          { name: '@mui/material', importNames: ['Typography'], message: 'Use Title/Text components instead of Typography.' },
+        ],
+      }],
     },
   },
   prettier,
+  { files: ['src/components/Typography/Title.tsx', 'src/components/Typography/Text.tsx'], rules: { 'no-restricted-imports': 'off' } },
   { ignores: ['dist', 'node_modules', 'playwright-report'] },
 );

@@ -1,16 +1,16 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
-import Typography from '@mui/material/Typography';
 
 import { LazyLoadedSkillsPlot } from './LoadablePlot';
 import { skills } from '../SkillsData/utils';
+import { Title } from 'src/components/Typography/Title';
 
 export function SkillsPlots() {
   return (
     <Container maxWidth="lg">
-      <Typography variant="h1" gutterBottom>
+      <Title variant="h1" gutterBottom component="h1">
         Skill Plots
-      </Typography>
+      </Title>
       <Box
         sx={{
           display: 'flex',

@@ -1,16 +1,16 @@
 import Box from '@mui/material/Box';
 import Container from '@mui/material/Container';
-import Typography from '@mui/material/Typography';
 
 import { PUBLICATIONS } from './data';
 import { Publication } from './Publication';
+import { Title } from 'src/components/Typography/Title';
 
 export function Publications() {
   return (
     <Container>
-      <Typography variant="h1" gutterBottom>
+      <Title variant="h1" gutterBottom component="h1">
         Publications
-      </Typography>
+      </Title>
       <Box sx={{ display: 'grid', gap: 1 }}>
         {PUBLICATIONS.map((publication) => {
           return <Publication key={publication.name} publication={publication} />;
