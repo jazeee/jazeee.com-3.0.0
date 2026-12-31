@@ -8,8 +8,8 @@ test('Can Open Flaky tests articles', async ({ page }) => {
   await page.getByRole('link', { name: 'Articles' }).click();
   await page.getByRole('link', { name: 'Flaky Tests and Engineering' }).click();
   await page.getByText('Achieving the insurmountable.').click();
-  await expect(page.getByRole('heading')).toContainText('Flaky Tests and Engineering Impact');
+  await expect(page.getByRole('heading', { name: 'Flaky Tests and Engineering Impact' })).toBeVisible();
   await page.getByRole('link', { name: 'next post' }).click();
-  await expect(page.getByRole('heading')).toContainText('Reliable Testing Guidelines');
+  await expect(page.getByRole('heading', {name: 'Reliable Testing Guidelines' })).toBeVisible();
   await expect(page.getByText('Conclusion')).toBeVisible();
 });
