@@ -24,7 +24,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
-    "@types/lodash": "4.17.0",
+    "@types/lodash": "4.17.28",
     "@types/node": "20.12.7",
     "@types/plotly.js": "2",
     "@types/react": "18.2.79",
