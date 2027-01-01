@@ -1,6 +1,7 @@
 import { Data } from 'plotly.js';
-import { useState } from 'react';
-import Plot from 'react-plotly.js';
+import { useState, type ComponentType } from 'react';
+import type { PlotParams } from 'react-plotly.js';
+import * as ReactPlotlyModule from 'react-plotly.js';
 
 import { DARKEST_BLUE } from 'src/components/Theme/MuiThemeProvider';
 import { usePaletteModeContext } from 'src/components/Theme/paletteModeContext';
@@ -27,6 +28,17 @@ export interface ISkillsPlotProps {
   skillType: string;
   titleIsVisible?: boolean;
 }
+
+type ReactPlotlyDefault = typeof ReactPlotlyModule & { default?: unknown };
+
+/**
+ * react-plotly.js ships CommonJS, so under this bundler its `default` is the module namespace.
+ * Unwrap the nested default to obtain the Plot component.
+ */
+const reactPlotly = ReactPlotlyModule as unknown as ReactPlotlyDefault;
+const Plot = ((reactPlotly.default as { default?: unknown } | undefined)?.default
+  ?? reactPlotly.default
+  ?? reactPlotly) as ComponentType<PlotParams>;
 
 export function SkillsPlot(props: ISkillsPlotProps) {
   const { skillType = 'Language', titleIsVisible = true } = props;
