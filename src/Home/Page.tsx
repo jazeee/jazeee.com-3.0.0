@@ -22,9 +22,9 @@ export function HomePage() {
       <Spacer height={2} />
       <SkillsPlotsImageContainer />
       <Spacer height={2} />
-      <ContributionMetrics2019AndOnContainer />
-      <Spacer height={2} />
       <ContributionMetrics2024AndOnContainer />
+      <Spacer height={2} />
+      <ContributionMetrics2019AndOnContainer />
       <Spacer height={2} />
       <SoftwareProjects />
       <Spacer height={2} />
