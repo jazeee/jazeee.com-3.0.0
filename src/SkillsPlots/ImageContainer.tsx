@@ -8,13 +8,13 @@ import { usePaletteModeContext } from 'src/components/Theme/paletteModeContext';
 import { Title } from 'src/components/Typography/Title';
 
 const desktopSkillsPlotImages = {
-  dark: '/static/images/skillPlotsDarkMode-2024.png',
-  light: '/static/images/skillPlotsLightMode-2024.png',
+  dark: '/static/images/skillPlotsDarkMode-2027.png',
+  light: '/static/images/skillPlotsLightMode-2027.png',
 };
 
 const mobileSkillsPlotImages = {
-  dark: '/static/images/skillPlotsDarkModeMobile-2024.png',
-  light: '/static/images/skillPlotsLightModeMobile-2024.png',
+  dark: '/static/images/skillPlotsDarkModeMobile-2027.png',
+  light: '/static/images/skillPlotsLightModeMobile-2027.png',
 };
 
 export function SkillsPlotsImageContainer() {
