@@ -52,6 +52,12 @@ export function PostsPage() {
               My Engineering Contributions from 2019-2023
             </InternalLink>
           </Text>
+          <Text>
+            Notable Health Experiences -{' '}
+            <InternalLink to="./notable-health-2024-2026">
+              My Engineering Experience at Notable Health 2024-2026
+            </InternalLink>
+          </Text>
         </Box>
       </Container>
     </Layout>
