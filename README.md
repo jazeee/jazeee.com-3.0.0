@@ -26,5 +26,9 @@ This code is for [jazeee.com](https://jazeee.com)
 
 ### Deploying
 
-* `aws s3 sync ./build/ s3://www-2023 --profile ...`
+You may have profile set in AWS_PROFILE (your user on AWS).
+If so, no need for `--profile`
+
+* `aws s3 sync ./dist/ s3://www-2023 --profile ...`
 * Invalidate cloudfront distribution.
+  * `aws cloudfront create-invalidation --distribution-id EK4UUV1ZP92J0 --paths "/*"`
